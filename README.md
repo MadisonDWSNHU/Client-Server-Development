@@ -1,7 +1,6 @@
 # Client-Server-Development
 This project uses MongoDB, Jupyter Notebook, and Python
 
-About the Project/Project Title
 This project involved the creation of a dashboard for an international animal rescue called “Grazioso Salvare”. This company finds dog breeds that are statistically highly intelligent and obedient for the usage of search and rescue training. 
 
 Motivation
